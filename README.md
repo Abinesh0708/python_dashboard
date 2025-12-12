@@ -1,4 +1,7 @@
 # 📊 Professional Business Dashboard
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://python-dashboard-ewtxxcj8sdll9jezgsqcdn.streamlit.app/)
+
+![Dashboard Preview](assets/dashboard_preview.png)
 
 An interactive Python-based dashboard built with **Streamlit** and **Plotly**. This application visualizes sales data with key performance indicators (KPIs) and dynamic charts.
 
@@ -97,5 +100,3 @@ This project includes a `Procfile` and `runtime.txt` for deployment on platforms
    - **Start Command**: `streamlit run app.py --server.port=$PORT --server.address=0.0.0.0`
 4. Deploy.
 
-### Note on Vercel
-> ⚠️ **Not Recommended**: Vercel is designed for serverless functions, while Streamlit requires a persistent WebSocket connection. Deploying to Vercel often leads to timeout issues or endless loading screens.
